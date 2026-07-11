@@ -59,7 +59,7 @@ a{
 }
 /* Meet speaker style */
 .meet-speaker{
-    padding: 40px 0;
+    padding: 100px 0;
 }
 .meet-speaker h2{
     text-align: center;
@@ -148,4 +148,39 @@ a{
 .special{
     background-color: rgb(5, 5, 39);
     color: white;
+}
+/* AI section style */
+.hackathon{
+    padding: 40px 0;
+}
+.hackathon h2{
+    text-align: center;
+    font-size: 30px;
+    margin:  30px;
+}
+.hackathon-p{
+    text-align: center;
+    margin-bottom: 50px;
+}
+.hackathon hr{
+    margin: 30px 0;
+}
+.hackathon-card{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 40px;
+    padding: 30px;
+}
+.box{
+    border: 1px solid lightgray;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+}
+.box h3{
+    margin-bottom: 10px;
+}
+.btn{
+    text-align: center;
+    margin: 30px 0;
 }
