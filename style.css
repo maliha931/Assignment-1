@@ -184,3 +184,24 @@ a{
     text-align: center;
     margin: 30px 0;
 }
+/* footer style */
+footer{
+    background-color: rgb(20, 20, 62);
+    padding: 30px 0;
+}
+.footer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.footer-link{
+    display: flex;
+    gap: 20px;
+}
+.footer p{
+    color: gray;
+}
+.footer-link a{
+    color: gray;
+    text-decoration: none;
+}
