@@ -1,0 +1,1 @@
+I am building a DevConf 2026 conference website using only basic HTML and CSS. Please suggest a unique section that fits the theme of a developer conference. The section should be simple, creative, and suitable for me as I am a beginner. It can be Sponsors, Venue, FAQ, Newsletter Signup, Hackathon Details, Past Highlights, Job Board, etc. any one.
